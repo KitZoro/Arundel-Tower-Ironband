@@ -1,0 +1,9 @@
+MUSIC DURATION VERIFICATION
+boss.ogg           132.000000
+defeat.ogg         132.000000
+final.ogg          132.000000
+title.ogg          132.000000
+tower_high.ogg     132.000000
+tower_low.ogg      132.000000
+tower_mid.ogg      132.000000
+victory.ogg        132.000000

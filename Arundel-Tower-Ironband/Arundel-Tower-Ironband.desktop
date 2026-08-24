@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Arundel Tower: Ironband
+Comment=Angband-inspired Arundel Tower liberation roguelike
+Exec=./PLAY-IRONBAND
+Terminal=false
+Categories=Game;RolePlaying;

@@ -1,0 +1,4 @@
+PASS: 100-floor reachability, save/load, and 200-turn worm stress test.
+Launcher return code in sandbox (pygame unavailable): 1
+Arundel Tower: Ironband requires pygame 2.5 or newer.
+Install it with:  python3 -m pip install --user pygame
